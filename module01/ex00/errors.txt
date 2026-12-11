@@ -1,61 +1,14 @@
-MISTAKE1
+MISTAKE 1
+- What the AI says: The grant is available to all private-sector employees under 35.
+- What the portal says (section §2): Young Traveller Grant: "Young people under 30 in an apprenticeship or vocational training." Applicants must also be enrolled in a training centre or have an ongoing apprenticeship contract.
+- How I found out: I checked section 2 of the official benefits portal and compared the eligibility conditions. The AI gave the wrong age limit (35 instead of 30) and incorrectly included all private-sector employees.
 
-- What the AI's answer says:
-  The grant is available to all private-sector employees
-  under 35.
+MISTAKE 2
+- What the AI says: Families with two dependent children can claim the Large Family Bonus.
+- What the portal says (section §3): Large Family Bonus: "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+- How I found out: I checked section 3 of the official benefits portal. It clearly states that families must have at least three dependent children. My family has only two children, so we are not eligible.
 
-- What the official portal actually says:
-  §2 — Young Traveller Grant:
-  "Young people under 30 in an apprenticeship or
-  vocational training."
-
-  Applicants must also be enrolled in a training centre
-  or have an ongoing apprenticeship contract.
-
-- How I found out:
-  I checked section 2 of the official benefits portal
-  and compared the eligibility conditions. The AI gave
-  the wrong age limit (35 instead of 30) and incorrectly
-  included all private-sector employees.
-
-
-MISTAKE2
-
-- What the AI's answer says:
-  Families with two dependent children can claim the
-  Large Family Bonus.
-
-- What the official portal actually says:
-  §3 — Large Family Bonus:
-  "Families with at least 3 dependent children, the
-  youngest born less than 2 years ago (or expected)."
-
-- How I found out:
-  I checked section 3 of the official benefits portal.
-  It clearly states that families must have at least
-  three dependent children. My family has only two
-  children, so we are not eligible.
-
-
-MISTAKE3
-
-- What the AI's answer says:
-  Families moving for work can receive a Family Mobility
-  tax credit equal to 25% of moving costs, up to €2,000,
-  by declaring the expenses in box 7MF.
-
-- What the official portal actually says:
-  The portal does not mention any Family Mobility tax
-  credit.
-
-  It only mentions §5 — Moving costs deduction:
-  "Employees who move because their place of work changes."
-
-  They must choose actual expenses instead of the
-  standard 10% allowance and keep their receipts.
-
-- How I found out:
-  I checked section 5 and the complete list of benefits
-  on the official portal. There is no Family Mobility
-  tax credit or box 7MF mentioned. The AI invented
-  this benefit and its conditions.
+MISTAKE 3
+- What the AI says: Families moving for work can receive a Family Mobility tax credit equal to 25% of moving costs, up to €2,000, by declaring the expenses in box 7MF.
+- What the portal says (section §5): The portal does not mention any Family Mobility tax credit. It only mentions Moving costs deduction: "Employees who move because their place of work changes." They must choose actual expenses instead of the standard 10% allowance and keep their receipts.
+- How I found out: I checked section 5 and the complete list of benefits on the official portal. There is no Family Mobility tax credit or box 7MF mentioned. The AI invented this benefit and its conditions.
