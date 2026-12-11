@@ -1,7 +1,7 @@
 | Action | Owner | Deadline |
 |--------|-------|----------|
 | Prepare and send matt brass 3D renders of the 3 lamps to the client. | Sofia Reyes | In 5 days |
-| Produce 3 matt brass prototypes for the client. | Thomas Petit | In 10 days |
+| Produce 3 matt brass prototypes for the client. | Thomas Petit | In 9 days |
 | Confirm the final order quantity with the client (maximum 1,800 units for launch). | You (Project Manager) | Within 6 days |
 | Confirm with the client that 2,000 units are impossible for launch; propose 1,800 units maximum. | You (Project Manager) | As soon as possible |
 | Confirm with Santraginus Glass the additional 300 globes and negotiate the separate delivery. | You (Project Manager) | As soon as possible |
