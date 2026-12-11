@@ -1,0 +1,19 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Prepare and send matt brass 3D renders of the 3 lamps to the client. | Sofia Reyes | In 5 days |
+| Produce 3 matt brass prototypes for the client. | Thomas Petit | In 10 days |
+| Confirm the final order quantity with the client (maximum 1,800 units for launch). | You (Project Manager) | Within 6 days |
+| Confirm with the client that 2,000 units are impossible for launch; propose 1,800 units maximum. | You (Project Manager) | As soon as possible |
+| Confirm with Santraginus Glass the additional 300 globes and negotiate the separate delivery. | You (Project Manager) | As soon as possible |
+| Coordinate the delivery of the additional 300 globes, one week after the first delivery. | Aiko Nguyen / Thomas Petit | After first delivery (Day 30) |
+| Confirm the production and separate delivery plan for the additional 300 lamps, one week after launch. | Thomas Petit | Before confirming quantities with client |
+| Book transport for the first delivery of globes (1,500 or confirmed quantity). | Aiko Nguyen | Within 6 days |
+| Update the packaging files with Bazar Betelgeuse's new logo and brand guidelines. | Sofia Reyes | Before the new logo launch (in 12 days) |
+| Confirm the packaging approval process and obtain Helena's approval before printing. | You (Project Manager) / Helena Brandt | Before printing |
+| Confirm the deadline for final packaging files with production. | You (Project Manager) / Thomas Petit | As soon as possible |
+| Arrange a call with Helena Brandt to reassure the client and discuss the launch plan and quantities. | You (Project Manager) | Within the next few days |
+| Prepare and send a short AUBE project status update covering progress, risks and recommendations. | You (Project Manager) | Within 3 days, before 9:00 AM |
+| Monitor Santraginus Glass delivery of the 1,500 globes to the Light City site. | Thomas Petit / Aiko Nguyen | In 23 days |
+| Complete assembly of the first batch of lamps. | Thomas Petit | Within 2 weeks after globe delivery (Day 37) |
+| Arrange transport of the finished lamps to Bazar Betelgeuse warehouses. | Aiko Nguyen | 3 days after assembly (Day 40) |
+| Confirm the final launch delivery schedule and communicate any risks to the client. | You (Project Manager) | As soon as possible |

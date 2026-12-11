@@ -1,0 +1,40 @@
+1. Date, Subject, and Participants
+
+- Date: Today (exact date to be filled in if required)
+- Subject: Marketing launch meeting for the range
+- Participants:
+  - Speaker 1: Meeting Host / Project Manager
+  - Speaker 2: Marek (Manager / decision-maker)
+  - Speaker 3: Leo (Marketing / Advertising and Influencer Coordination)
+  - Speaker 4: Sofia (Designer)
+
+2. Decisions Made
+
+- The retail price of the bedside lamp was changed from €89 to €79 to position the AUBE range as an entry-level product and remain competitive with Bazar Betelgeuse's existing lamps. The revised price was confirmed as profitable.
+- The photo shoot was rescheduled to take place in 14 days because the photographer was unavailable on the original date.
+- The photo shoot will use the matt brass prototypes being produced by Thomas, expected to be ready in 9 days.
+- The advertising budget was revised from €15,000 to €12,000 to improve the chances of approval by the Finance Department. Final approval is still pending.
+- The advertising campaign is expected to focus mainly on the Sub-Ether network, with additional advertising inserts in The Hitchhiker's Guide to the Galaxy.
+- The influencer selection and payment approach were not decided. The team agreed to revisit this once the advertising budget is approved.
+
+3. Action Items
+
+| What | Who | By When |
+|------|-----|---------|
+| Update the agreed retail price to €79 instead of €89. | Speaker 1 (Meeting Host) | Not specified |
+| Complete production of the matt brass prototypes needed for the photo shoot. | Thomas | In 9 days |
+| Confirm the rescheduled photo shoot with the photographer. | Speaker 1 (Meeting Host) | As soon as possible |
+| Prepare and send the photo shoot brief. | Sofia (Speaker 4) | Within 1 week |
+| Conduct the photo shoot using the matt brass prototypes. | Sofia / Photographer | In 14 days |
+| Deliver the photo shoot images for the launch visuals. | Sofia / Photographer | Within 3 weeks at the latest |
+| Revise the advertising budget breakdown to reflect the proposed €12,000 budget. | Leo (Speaker 3) | In 4 days |
+| Present the proposed €12,000 advertising budget to the Finance Department for approval. | Marek (Speaker 2) | In 8 days |
+| Prepare and send the influencer list with estimated costs. | Leo (Speaker 3) | In 8 days |
+| Review the influencer list and decide whether to pay influencers or send them lamps. | Marek / Marketing Team | After the advertising budget is approved |
+
+4. Open Issues (Undecided)
+
+- Advertising budget approval: The proposed €12,000 budget still requires approval from the Finance Department.
+- Influencer collaboration approach: The team has not decided whether influencers will receive payment or free lamps.
+- Influencer selection: The proposed list and cost estimates from Leo need to be reviewed before selecting influencers.
+- Final advertising allocation: The detailed distribution of the €12,000 budget across the Sub-Ether network and advertising inserts remains to be confirmed after the budget breakdown and Finance Department review.
