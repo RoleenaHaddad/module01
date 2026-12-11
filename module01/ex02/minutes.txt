@@ -3,10 +3,10 @@
 - Date: Today (exact date to be filled in if required)
 - Subject: Marketing launch meeting for the range
 - Participants:
-  - Speaker 1: Meeting Host / Project Manager
-  - Speaker 2: Marek (Manager / decision-maker)
-  - Speaker 3: Leo (Marketing / Advertising and Influencer Coordination)
-  - Speaker 4: Sofia (Designer)
+  - you Project Manager
+  - Marek Manager
+  - Leo Marketing
+  - Sofia Designer
 
 2. Decisions Made
 
